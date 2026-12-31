@@ -2,7 +2,7 @@
 
 A responsive business landing page for **Kesar Bakes** (a fictional mother-and-daughter eggless home bakery in Indore): hero banner, 8-item menu grid, why-us section with first-order offer (`FIRSTBITE`), fictional sample reviews, accessible order enquiry form, and footer.
 
-**Live page:** _(Paste your GitHub Pages or Netlify URL here after publishing)_
+**Live page:** https://sathishr22.github.io/edvyro-web-development-task-2/
 
 ## Screenshots
 

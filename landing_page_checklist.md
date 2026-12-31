@@ -30,4 +30,4 @@
 
 ## Publish
 
-- [ ] Live link, phone and laptop screenshots in the README. (Phone and laptop screenshots are added; paste your live GitHub Pages or Netlify URL into `README.md` once published.)
+- [x] Live link, phone and laptop screenshots in the README.
