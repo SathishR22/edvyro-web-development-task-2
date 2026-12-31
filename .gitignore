@@ -1,0 +1,4 @@
+# Exclude raw uncompressed images (brief advises against uploading raw 2000 px JPEGs)
+images/raw/
+.DS_Store
+Thumbs.db
